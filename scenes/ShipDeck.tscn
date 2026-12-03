@@ -1,0 +1,84 @@
+[ext_node]
+<scene layout:true>
+	<node name="ShipDeck" type="Node3D" position:X:0 position:Y:0>
+		<child node name="Floor" type="StaticBody3D" position:X:0 position:Y:0>
+			<child node name="CollisionShape3D" type="CollisionShape3D" position:X:0 position:Y:0>
+				<property name="shape" typeof="Shape3D">
+					<property name="shape" typeof="BoxShape3D">
+						<property name="size" typeof="Vector3">Vector3(20, 1, 20)</property>
+					</property>
+				</property>
+			</child>
+			<child node name="MeshInstance3D" type="MeshInstance3D" position:X:0 position:Y:0>
+				<property name="mesh" typeof="Mesh">
+					<property name="mesh" typeof="BoxMesh">
+						<property name="size" typeof="Vector3">Vector3(20, 1, 20)</property>
+					</property>
+				</property>
+			</child>
+		</child>
+		<child node name="NavigationConsole" type="Node3D" position:X:0 position:Y:0>
+			<child node name="InteractionArea" type="Area3D" position:X:0 position:Y:0>
+				<child node name="CollisionShape3D" type="CollisionShape3D" position:X:0 position:Y:0>
+					<property name="shape" typeof="Shape3D">
+						<property name="shape" typeof="SphereShape3D">
+							<property name="radius" type:Float>3.0</property>
+						</property>
+					</property>
+				</child>
+			</child>
+			<child node name="MeshInstance3D" type="MeshInstance3D" position:X:0 position:Y:0>
+				<property name="mesh" typeof="Mesh">
+					<property name="mesh" typeof="BoxMesh">
+						<property name="size" typeof="Vector3">Vector3(4, 2, 2)</property>
+					</property>
+				</property>
+			</child>
+		</child>
+		<child node name="CrewmateEcho" type="Node3D" position:X:5 position:Y:0 position:Z:5>
+			<child node name="InteractionArea" type="Area3D" position:X:0 position:Y:0>
+				<child node name="CollisionShape3D" type="CollisionShape3D" position:X:0 position:Y:0>
+					<property name="shape" typeof="Shape3D">
+						<property name="shape" typeof="SphereShape3D">
+							<property name="radius" type:Float>2.5</property>
+						</property>
+					</property>
+				</child>
+			</child>
+			<child node name="MeshInstance3D" type="MeshInstance3D" position:X:0 position:Y:0>
+				<property name="mesh" typeof="Mesh">
+					<property name="mesh" typeof="CapsuleMesh">
+						<property name="diameter" type:Float>1.5</property>
+						<property name="height" type:Float>3.0</property>
+					</property>
+				</property>
+			</child>
+		</child>
+		<child node name="Player" type="CharacterBody3D" position:X:0 position:Y:1 position:Z:0>
+			<child node name="CollisionShape3D" type="CollisionShape3D" position:X:0 position:Y:0>
+				<property name="shape" typeof="Shape3D">
+					<property name="shape" typeof="CapsuleShape3D">
+						<property name="diameters" typeof="Vector3">Vector3(1, 2, 1)</property>
+					</property>
+				</property>
+			</child>
+			<child node name="MeshInstance3D" type="MeshInstance3D" position:X:0 position:Y:0>
+				<property name="mesh" typeof="Mesh">
+					<property name="mesh" typeof="CapsuleMesh">
+						<property name="diameter" type:Float>1</property>
+						<property name="height" type:Float>2</property>
+					</property>
+				</property>
+			</child>
+			<child node name="Camera3D" type="Camera3D" position:X:0 position:Y:3 position:Z:0>
+				<property name="current_camera" type="Camera3D">
+					<property name="current_camera" type="Camera3D">
+						<property name="fov" type:Float>70</property>
+						<property name="position" typeof="Vector3">Vector3(0, 5, 7)</property>
+						<property name="rotation" typeof="Vector3">Vector3(0, 0, 0)</property>
+					</property>
+				</property>
+			</child>
+		</child>
+	</node>
+</scene>

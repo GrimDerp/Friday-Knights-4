@@ -1,0 +1,26 @@
+[
+    {
+        "name": "Unit_01",
+        "modelTag": "Pioneer",
+        "hp": 100,
+        "compute": 15
+    },
+    {
+        "name": "Unit_02",
+        "modelTag": "Architect",
+        "hp": 80,
+        "compute": 25
+    },
+    {
+        "name": "Unit_03",
+        "modelTag": "Explorer",
+        "hp": 120,
+        "compute": 20
+    },
+    {
+        "name": "Unit_04",
+        "modelTag": "Chronicler",
+        "hp": 90,
+        "compute": 30
+    }
+]

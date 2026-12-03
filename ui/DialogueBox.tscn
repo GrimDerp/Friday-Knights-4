@@ -1,0 +1,26 @@
+[ext_node]
+<scene layout:true>
+	<node name="DialogueBox" type="Control" position:X:0 position:Y:0>
+		<child node name="Background" type="ColorRect" position:X:0 position:Y:0>
+			<property name="color" typeof="Color">
+				<property name="color" type="Color">(0.1, 0.1, 0.1, 1)</property>
+			</property>
+			<property name="size" typeof="Vector2">Vector2(800, 150)</property>
+			<property name="offset_left" type="int">40</property>
+			<property name="offset_top" type="int">40</property>
+			<property name="offset_right" type="int">-40</property>
+			<property name="offset_bottom" type="int">-40</property>
+		</child>
+		<child node name="TextLabel" type="Label" position:X:0 position:Y:0>
+			<property name="text" type:String>Waiting for words...</property>
+			<property name="horizontal_alignment" type="Layout.Alignment_Center">2</property>
+			<property name="vertical_alignment" type="Layout.Alignment_Center">2</property>
+			<property name="font_size" type:Integer>24</property>
+			<property name="position" typeof="Vector2">Vector2(400, 75)</property>
+			<property name="offset_left" type="int">50</property>
+			<property name="offset_top" type="int">50</property>
+			<property name="offset_right" type="int">-50</property>
+			<property name="offset_bottom" type="int">-50</property>
+		</child>
+	</node>
+</scene>

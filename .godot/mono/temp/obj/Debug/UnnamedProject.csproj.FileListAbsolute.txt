@@ -1,0 +1,17 @@
+F:\AiStuff\Projects\Workbench2\Friday-Knights-4\.godot\mono\temp\obj\Debug\UnnamedProject.csproj.AssemblyReference.cache
+F:\AiStuff\Projects\Workbench2\Friday-Knights-4\.godot\mono\temp\obj\Debug\UnnamedProject.GeneratedMSBuildEditorConfig.editorconfig
+F:\AiStuff\Projects\Workbench2\Friday-Knights-4\.godot\mono\temp\obj\Debug\UnnamedProject.AssemblyInfoInputs.cache
+F:\AiStuff\Projects\Workbench2\Friday-Knights-4\.godot\mono\temp\obj\Debug\UnnamedProject.AssemblyInfo.cs
+F:\AiStuff\Projects\Workbench2\Friday-Knights-4\.godot\mono\temp\obj\Debug\UnnamedProject.csproj.CoreCompileInputs.cache
+F:\AiStuff\Projects\Workbench2\Friday-Knights-4\.godot\mono\temp\bin\Debug\UnnamedProject.deps.json
+F:\AiStuff\Projects\Workbench2\Friday-Knights-4\.godot\mono\temp\bin\Debug\UnnamedProject.runtimeconfig.json
+F:\AiStuff\Projects\Workbench2\Friday-Knights-4\.godot\mono\temp\bin\Debug\UnnamedProject.dll
+F:\AiStuff\Projects\Workbench2\Friday-Knights-4\.godot\mono\temp\bin\Debug\UnnamedProject.pdb
+F:\AiStuff\Projects\Workbench2\Friday-Knights-4\.godot\mono\temp\bin\Debug\GodotSharp.dll
+F:\AiStuff\Projects\Workbench2\Friday-Knights-4\.godot\mono\temp\bin\Debug\GodotSharpEditor.dll
+F:\AiStuff\Projects\Workbench2\Friday-Knights-4\.godot\mono\temp\obj\Debug\UnnamedP.E27C96BB.Up2Date
+F:\AiStuff\Projects\Workbench2\Friday-Knights-4\.godot\mono\temp\obj\Debug\UnnamedProject.dll
+F:\AiStuff\Projects\Workbench2\Friday-Knights-4\.godot\mono\temp\obj\Debug\refint\UnnamedProject.dll
+F:\AiStuff\Projects\Workbench2\Friday-Knights-4\.godot\mono\temp\obj\Debug\UnnamedProject.pdb
+F:\AiStuff\Projects\Workbench2\Friday-Knights-4\.godot\mono\temp\obj\Debug\UnnamedProject.genruntimeconfig.cache
+F:\AiStuff\Projects\Workbench2\Friday-Knights-4\.godot\mono\temp\obj\Debug\ref\UnnamedProject.dll

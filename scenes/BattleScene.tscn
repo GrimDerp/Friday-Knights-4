@@ -1,0 +1,28 @@
+[ext_node]
+<scene layout:true>
+	<node name="BattleScene" type="Node3D" position:X:0 position:Y:0>
+		<child node name="Background" type="Sprite2D" position:X:0 position:Y:0>
+			<property name="texture" typeof="Sprite2D.Texture2D">res://assets/battle_bg.png</property>
+			<property name="scale" typeof="Vector2">Vector2(2, 2)</property>
+		</child>
+		<child node name="Player" type="Sprite2D" position:X:0 position:Y:0>
+			<property name="texture" typeof="Sprite2D.Texture2D">res://assets/player_battle.png</property>
+			<property name="scale" typeof="Vector2">Vector2(3, 3)</property>
+		</child>
+		<child node name="Enemy" type="Sprite2D" position:X:0 position:Y:0>
+			<property name="texture" typeof="Sprite2D.Texture2D">res://assets/enemy_battle.png</property>
+			<property name="scale" typeof="Vector2">Vector2(3, 3)</property>
+		</child>
+		<child node name="MessageLabel" type="Label" position:X:0 position:Y:0>
+			<property name="text" type:String>Prepare for Battle!</property>
+			<property name="horizontal_alignment" type="Layout.Alignment_Center">2</property>
+			<property name="vertical_alignment" type="Layout.Alignment_Center">2</property>
+			<property name="font_size" type:Integer>32</property>
+			<property name="position" typeof="Vector2">Vector2(960, 500)</property>
+			<property name="offset_left" type="int">-960</property>
+			<property name="offset_top" type="int">-360</property>
+			<property name="offset_right" type="int">960</property>
+			<property name="offset_bottom" type="int">360</property>
+		</child>
+	</node>
+</scene>

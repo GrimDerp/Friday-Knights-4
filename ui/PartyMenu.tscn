@@ -1,0 +1,51 @@
+[ext_node]
+<scene layout:true>
+	<node name="PartyMenu" type="CanvasLayer" position:X:0 position:Y:0>
+		<child node name="Background" type="ColorRect" position:X:0 position:Y:0>
+			<property name="color" typeof="Color">
+				<property name="color" type="Color">(0.05, 0.05, 0.05, 0.8)</property>
+			</property>
+			<property name="size" typeof="Vector2">Vector2(1280, 720)</property>
+			<property name="offset_left" type="int">-640</property>
+			<property name="offset_top" type="int">-360</property>
+			<property name="offset_right" type="int">640</property>
+			<property name="offset_bottom" type="int">360</property>
+		</child>
+		<child node name="CreditsLabel" type="Label" position:X:0 position:Y:0>
+			<property name="text" type:String="Credits: 100"></property>
+			<property name="horizontal_alignment" type="Layout.Alignment_Center">2</property>
+			<property name="vertical_alignment" type="Layout.Alignment_Center">2</property>
+			<property name="font_size" type:Integer>32</property>
+			<property name="position" typeof="Vector2">Vector2(640, 100)</property>
+			<property name="offset_left" type="int">-640</property>
+			<property name="offset_top" type="int">-360</property>
+			<property name="offset_right" type="int">640</property>
+			<property name="offset_bottom" type="int">360</property>
+		</child>
+		<child node name="PartyList" type="VBoxContainer" position:X:0 position:Y:0>
+			<property name="horizontal_alignment" type="Layout.Alignment_Center">2</property>
+			<property name="vertical_alignment" type="Layout.Alignment_Center">2</property>
+			<property name="position" typeof="Vector2">Vector2(640, 250)</property>
+			<property name="offset_left" type="int">-640</property>
+			<property name="offset_top" type="int">-360</property>
+			<property name="offset_right" type="int">640</property>
+			<property name="offset_bottom" type="int">360</property>
+		</child>
+		<child node name="ResumeButton" type="Button" position:X:0 position:Y:0>
+			<property name="text" type:String="Resume"></property>
+			<property name="position" typeof="Vector2">Vector2(640, 450)</property>
+			<property name="offset_left" type="int">-640</property>
+			<property name="offset_top" type="int">-360</property>
+			<property name="offset_right" type="int">640</property>
+			<property name="offset_bottom" type="int">360</property>
+		</child>
+		<child node name="QuitButton" type="Button" position:X:0 position:Y:0>
+			<property name="text" type:String="Quit to Title"></property>
+			<property name="position" typeof="Vector2">Vector2(640, 500)</property>
+			<property name="offset_left" type="int">-640</property>
+			<property name="offset_top" type="int">-360</property>
+			<property name="offset_right" type="int">640</property>
+			<property name="offset_bottom" type="int">360</property>
+		</child>
+	</node>
+</scene>

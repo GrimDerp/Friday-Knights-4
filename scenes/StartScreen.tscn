@@ -1,0 +1,21 @@
+[ext_node]
+<scene layout:true>
+	<node name="StartScreen" type="Node2D" position:X:0 position:Y:0>
+		<child node name="Background" type="Sprite2D" position:X:0 position:Y:0>
+			<property name="texture" typeof="Sprite2D.Texture2D">res://assets/background.png</property>
+			<property name="scale" typeof="Vector2">Vector2(1, 1)</property>
+		</child>
+		<child node name="Title" type="Label" position:X:0 position:Y:0>
+			<property name="text" type:String>Friday Knights 4</property>
+			<property name="horizontal_alignment" type="Layout.Alignment_Center">2</property>
+			<property name="vertical_alignment" type="Layout.Alignment_Center">2</property>
+			<property name="font_size" type:Integer>48</property>
+			<property name="position" typeof="Vector2">Vector2(320, 180)</property>
+		</child>
+		<child node name="PlayButton" type="Button" position:X:0 position:Y:0>
+			<property name="text" type:String>Press Start</property>
+			<property name="position" typeof="Vector2">Vector2(320, 350)</property>
+			<property name="font_size" type:Integer>24</property>
+		</child>
+	</node>
+</scene>

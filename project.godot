@@ -1,0 +1,63 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+configversion=5
+
+[application]
+
+config/name="Friday-Knights-4"
+run/main_scene="uid://bn6b80q25bhta"
+config/features=PackedStringArray("4.7", "C#")
+config.name="Friday Knights 4"
+config.window_default_size=Vector2(640, 480)
+config.window_Resizable=true
+config.window_use_gray_scale=false
+config.window_stretch=true
+config.window_stretch_mode="canvas_linear"
+config.window_stretch_aspect="keep"
+config.window_min_size=Vector2(640, 480)
+config.window_max_size=Vector2(1280, 960)
+
+[autoload]
+
+EventBus="*uid://ech4qji0dumm"
+GameManager="*uid://dci6hrunoucrw"
+SceneTransition="*uid://qfaw8xom1c15"
+_mcp_game_helper="*res://addons/godot_ai/runtime/game_helper.gd"
+
+[display]
+
+window_width=640
+window_height=480
+window_override_active=true
+window_override_visible=true
+
+[dotnet]
+
+project/assembly_name="UnnamedProject"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/godot_ai/plugin.cfg")
+
+[input]
+
+default_mouse_mode="Visible"
+default_cursor_shape="Arrow"
+
+[input_devices]
+
+point_size=10
+
+[rendering]
+
+renderer_liquid=true
+rendering_method="forward_plus"
+rendering_anti_aliasing=1

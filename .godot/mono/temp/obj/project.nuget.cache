@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "364gE04qRxVUQJIORbtJnr0WHSiLYlVF/MyIRTZmXNlj9LXjK5D2rU/A6NjJ5mxKlTTYDGh7NB7bFvBPt16v5A==",
+  "success": true,
+  "projectFilePath": "F:\\AiStuff\\Projects\\Workbench2\\Friday-Knights-4\\UnnamedProject.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\admin\\.nuget\\packages\\godot.sourcegenerators\\4.7.2\\godot.sourcegenerators.4.7.2.nupkg.sha512",
+    "C:\\Users\\admin\\.nuget\\packages\\godotsharp\\4.7.2\\godotsharp.4.7.2.nupkg.sha512",
+    "C:\\Users\\admin\\.nuget\\packages\\godotsharpeditor\\4.7.2\\godotsharpeditor.4.7.2.nupkg.sha512"
+  ],
+  "logs": []
+}
